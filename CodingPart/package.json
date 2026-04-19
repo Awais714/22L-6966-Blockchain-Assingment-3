@@ -1,0 +1,21 @@
+{
+  "name": "awais-supplychain-hardhat",
+  "version": "1.0.0",
+  "description": "Supply Chain DApp by Awais — Polygon Amoy",
+  "scripts": {
+    "compile":   "npx hardhat compile",
+    "test":      "npx hardhat test",
+    "deploy:local":  "npx hardhat run scripts/deploy.js --network localhost",
+    "deploy:amoy":   "npx hardhat run scripts/deploy.js --network amoy",
+    "deploy:mumbai": "npx hardhat run scripts/deploy.js --network mumbai",
+    "node":      "npx hardhat node",
+    "verify":    "npx hardhat verify --network amoy"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "hardhat": "^2.19.0"
+  },
+  "dependencies": {
+    "dotenv": "^16.3.1"
+  }
+}
